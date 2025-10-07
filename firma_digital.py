@@ -1,7 +1,7 @@
 """
 App de Firmas Digitales con Detección de Manos
-Autor: [Tu Nombre]
-Fecha: [Fecha]
+Autor: [Juan]
+Fecha: [07/10/2025]
 Licencia: MIT
 """
 
